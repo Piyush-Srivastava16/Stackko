@@ -1,0 +1,7 @@
+export default function Footer() {
+  return (
+    <footer style={{ textAlign: "center", padding: "15px", background: "#111", color: "white" }}>
+      © {new Date().getFullYear()} Stackko
+    </footer>
+  );
+}
